@@ -1,0 +1,11 @@
+name: Qitin
+description: Предложить мод для каталога
+title: "[Qitin] "
+body:
+  - type: textarea
+    id: pack
+    attributes:
+      label: Мод
+      description: Вставь JSON из редактора или ссылку на проект Modrinth. Опиши изменения. Не указывай личные данные.
+    validations:
+      required: true

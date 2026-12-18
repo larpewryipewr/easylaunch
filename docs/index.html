@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EasyLauncher — ПероБах! и Minecraft</title>
+    <link rel="icon" href="logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside>
+      <a class="brand" href="#home"><img src="logo.svg" alt="" />EasyLauncher</a>
+      <nav>
+        <a href="#home" data-icon="home">Главная</a>
+        <a href="#library" data-icon="layers">Версии</a>
+        <a href="#qitin" data-icon="tool">Qitin <small>Workshop</small></a>
+        <p>Игры</p>
+        <a href="#perobah"><img src="art/fox.webp" class="avatar" alt="" />ПероБах!</a>
+        <a href="#minecraft" data-icon="box">Minecraft</a>
+        <a href="#modrinth" data-icon="ring">Modrinth</a>
+      </nav>
+      <div class="below">
+        <a
+          href="https://github.com/larpewryipewr/easylaunch"
+          data-icon="code"
+          target="_blank"
+          rel="noopener"
+          >GitHub</a
+        ><a href="#install" data-icon="download">Скачать лаунчер</a>
+      </div>
+    </aside>
+    <main>
+      <header><span id="crumb"></span><a class="status" href="#install" id="status"></a></header>
+      <div id="view"></div>
+    </main>
+    <dialog id="modal">
+      <button id="close" aria-label="Закрыть">×</button>
+      <div id="detail"></div>
+    </dialog>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
