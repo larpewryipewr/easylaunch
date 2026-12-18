@@ -1,0 +1,2 @@
+a5fdfe2bca735a4373fcac5ae8dab09281f5e1efac752a557dda0918bdd20686  EasyLauncher-Fedora.tar.gz
+4f2ba66652d3ea0c0a187ad94cec07d03e955c53dbab16bf439fd13e1cd789ae  EasyLauncher-Windows.zip
